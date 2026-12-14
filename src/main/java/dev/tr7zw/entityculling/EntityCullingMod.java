@@ -242,6 +242,9 @@ public class EntityCullingMod
         init();
         ClientRegistry.registerKeyBinding(keybind);
         MinecraftForge.EVENT_BUS.register(this);
+        //? if 1.7.10 {
+        //FMLCommonHandler.instance().bus().register(this);
+        //? }
     }
 
     @Mod.EventHandler
